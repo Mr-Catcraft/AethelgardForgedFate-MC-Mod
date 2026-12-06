@@ -1,0 +1,24 @@
+{
+  "rarity.aethelgard_forged_fate.common": "Common",
+  "rarity.aethelgard_forged_fate.uncommon": "Uncommon",
+  "rarity.aethelgard_forged_fate.rare": "Rare",
+  "rarity.aethelgard_forged_fate.epic": "Epic",
+  "rarity.aethelgard_forged_fate.legendary": "Legend",
+
+  "tooltip.aethelgard_forged_fate.quest.hostile_kills": "Hostile mobs slain: %s/%s",
+  "tooltip.aethelgard_forged_fate.quest.boss_kills": "Bosses defeated: %s/%s",
+  "tooltip.aethelgard_forged_fate.quest.blocks_mined": "Blocks mined: %s/%s",
+  "tooltip.aethelgard_forged_fate.quest.ranged_hits": "Ranged hits: %s/%s",
+  "tooltip.aethelgard_forged_fate.quest.blocks_walked": "Blocks walked: %s/%s",
+  "tooltip.aethelgard_forged_fate.quest.sneak_blocks": "Sneaking distance: %s/%s",
+  "tooltip.aethelgard_forged_fate.quest.damage_taken": "Damage taken: %s/%s",
+  "tooltip.aethelgard_forged_fate.quest.underwater_ticks": "Underwater time: %s/%s",
+
+  "tooltip.aethelgard_forged_fate.stat.damage": "Damage",
+  "tooltip.aethelgard_forged_fate.stat.attack_speed": "Attack Speed",
+  "tooltip.aethelgard_forged_fate.stat.mining_speed": "Mining Speed",
+  "tooltip.aethelgard_forged_fate.stat.walk_speed": "Walk Speed",
+  "tooltip.aethelgard_forged_fate.stat.sneak_speed": "Sneak Speed",
+  "tooltip.aethelgard_forged_fate.stat.bonus_health": "Bonus Health",
+  "tooltip.aethelgard_forged_fate.stat.air_supply": "Underwater Air"
+}

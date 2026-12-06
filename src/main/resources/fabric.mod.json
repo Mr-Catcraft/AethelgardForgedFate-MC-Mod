@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "aethelgard_forged_fate",
+  "version": "${version}",
+  "name": "Aethelgard: Forged Fate",
+  "description": "RPG rarity tiers I-V, progression quests, custom enchantments, uncapped anvil and custom tooltips.",
+  "authors": ["Mr-Catcraft"],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/aethelgard_forged_fate/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "dev.mrcatcraft.client.ForgedFateClient"
+    ],
+    "main": [
+      "dev.mrcatcraft.ForgedFate"
+    ]
+  },
+  "mixins": [
+    "forgedfate.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
